@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{title}} - Japan Life Hub</title>
+  <meta name="description" content="{{meta_description}}">
+  <meta name="keywords" content="{{keywords}}">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{meta_description}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="{{publish_date}}">
+  <meta property="article:section" content="{{category}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{title}}">
+  <meta name="twitter:description" content="{{meta_description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+  <link rel="alternate" type="application/rss+xml" title="Japan Life Hub RSS" href="../feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">🇯🇵 Japan Life Hub</h1>
+      <nav class="main-nav">
+        <a href="../index.html#yoga" class="nav-link">🧘 ヨガ</a>
+        <a href="../index.html#fitness" class="nav-link">💪 フィットネス</a>
+        <a href="../index.html#recipes" class="nav-link">🍳 レシピ</a>
+        <a href="../index.html#tech" class="nav-link">💻 テクノロジー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-layout container">
+    <article class="article-main">
+      <header class="article-header">
+        <div class="article-meta-top">
+          <span class="article-category">{{category_display}}</span>
+          <span class="article-date">{{publish_date}}</span>
+        </div>
+        <h1 class="article-title">{{title}}</h1>
+        <p class="article-lead">{{lead_paragraph}}</p>
+        <div class="article-hero-image">
+          <img src="{{hero_image}}" alt="{{title}}" loading="eager">
+        </div>
+      </header>
+
+      <div class="article-body">
+        {{content}}
+      </div>
+
+      <footer class="article-footer">
+        <div class="article-tags">
+          {{tags}}
+        </div>
+        <div class="article-summary">
+          <h3>📌 まとめ</h3>
+          <p>{{summary}}</p>
+        </div>
+      </footer>
+    </article>
+
+    <aside class="article-sidebar">
+      <!-- Google AdSense placeholder -->
+      <!--
+        ========================================
+        Google AdSense - 要申请替换
+        ========================================
+        申请地址: https://www.google.com/adsense
+        获得 ca-pub-XXXXXXXX 和 data-ad-slot 后替换下方
+        ========================================
+      -->
+      <!--
+      <div class="ad-container">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXX"
+             data-ad-slot="XXXXXXXX"
+             data-ad-format="rectangle"></ins>
+        <script>
+          (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+      </div>
+      -->
+      <!-- ======================= -->
+
+      <div class="sidebar-section related-articles">
+        <h3>📚 相关文章</h3>
+        <ul class="related-list">
+          {{related_articles}}
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>🏷️ カテゴリ</h3>
+        <div class="category-links">
+          <a href="../index.html#yoga">🧘 ヨガ</a>
+          <a href="../index.html#fitness">💪 フィットネス</a>
+          <a href="../index.html#recipes">🍳 レシピ</a>
+          <a href="../index.html#tech">💻 テクノロジー</a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>🇯🇵 Japan Life Hub — 每日自动更新</p>
+      <p><a href="../feed.xml">📡 RSS Feed</a></p>
+    </div>
+  </footer>
+</body>
+</html>
